@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  @apply p-2
+}
+
+input, textarea{
+  @apply border border-slate-800 rounded
+}
